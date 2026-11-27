@@ -1,0 +1,5 @@
+node_modules/
+dist/
+dist-core/
+.env
+.DS_Store
